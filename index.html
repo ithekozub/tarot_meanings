@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Карты Таро</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Карты Таро</h1>
+            <div id="search-container">
+                <div class="search-wrapper">
+                    <input type="text" id="search-input" placeholder="Поиск по названию карты...">
+                    <span id="clear-search" class="hidden">&times;</span>
+                </div>
+            </div>
+        </header>
+        <main id="main-content">
+            <div id="home-screen">
+                <h2>Выберите категорию:</h2>
+                <div id="categories">
+                    <button class="category-button cat-major" data-category="major">Старшие арканы</button>
+                    <button class="category-button cat-wands" data-category="wands">Жезлы</button>
+                    <button class="category-button cat-cups" data-category="cups">Кубки</button>
+                    <button class="category-button cat-swords" data-category="swords">Мечи</button>
+                    <button class="category-button cat-pentacles" data-category="pentacles">Пентакли</button>
+                </div>
+            </div>
+            <div id="card-list-screen" class="hidden">
+                <button id="back-to-home" class="nav-button">Назад</button>
+                <h2 id="card-list-title"></h2>
+                <div id="card-list"></div>
+                <button id="back-to-home-bottom" class="nav-button">Назад</button>
+            </div>
+            <div id="card-detail-screen" class="hidden">
+                <div class="nav-button-container">
+                    <button id="back-to-list" class="nav-button">Назад</button>
+                    <button id="back-to-home-from-detail" class="nav-button btn-secondary">На главный экран</button>
+                </div>
+                <h2 id="card-name"></h2>
+                <img id="card-image" src="" alt="Карта Таро">
+                <div class="tab">
+                    <button class="tab-button active" data-tab="upright">Прямое</button>
+                    <button class="tab-button" data-tab="reversed">Перевернутое</button>
+                </div>
+                <div id="card-description">
+                    <div id="upright-meaning" class="tab-content"></div>
+                    <div id="reversed-meaning" class="tab-content hidden"></div>
+                </div>
+                <div class="nav-button-container">
+                    <button id="back-to-list-bottom" class="nav-button">Назад</button>
+                    <button id="back-to-home-from-detail-bottom" class="nav-button btn-secondary">На главный экран</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="data.js"></script>
+    <script src="image-map.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
